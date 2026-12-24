@@ -640,6 +640,12 @@
       "description": "MongoDB's BSON and Extended JSON, with mapping to your own structs and strict limits for untrusted input."
     },
     {
+      "name": "bsoup",
+      "category": "Libraries",
+      "url": "https://github.com/dallas-ng/bsoup",
+      "description": "A port of Python's Beautiful Soup that parses, searches, edits and prints HTML, even when it is broken."
+    },
+    {
       "name": "discord.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/discord.blood",
